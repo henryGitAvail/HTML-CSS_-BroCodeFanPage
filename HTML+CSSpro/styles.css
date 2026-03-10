@@ -1,0 +1,29 @@
+ul {
+    border: 2px solid;
+    background-color: cadetblue;
+}
+table {
+    border: 2;
+    background-color: black;
+}
+tr {
+    text-align: center;
+}
+th {
+    background-color: lightblue;
+}
+input {
+    background-color: lightgray;
+}
+#h21 {
+    background-color: yellowgreen;
+}
+h1 {
+    text-align: center;
+}
+.aBlue {
+    background-color: aliceblue;
+}
+.gray {
+    background-color: gray;
+}
